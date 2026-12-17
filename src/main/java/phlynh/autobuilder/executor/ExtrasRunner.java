@@ -314,7 +314,7 @@ public final class ExtrasRunner {
                     fail("no_item_" + t.id());
                     return;
                 }
-                BlockPos floor = BlockPos.ofFloor(t.x(), t.y(), t.z()).down();
+                BlockPos floor = BlockPos.ofFloored(t.x(), t.y(), t.z()).down();
                 clickPos = floor;
                 clickSide = Direction.UP;
                 clickHit = new Vec3d(t.x(), floor.getY() + 1, t.z());

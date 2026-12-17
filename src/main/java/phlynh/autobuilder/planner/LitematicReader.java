@@ -149,7 +149,7 @@ public final class LitematicReader {
                     float yaw = 0f;
                     if (em.get("Rotation") instanceof List<?> rl && !rl.isEmpty() && rl.get(0) instanceof Number ry) yaw = ry.floatValue();
                     double x = posX + px.doubleValue(), y = posY + py.doubleValue(), z = posZ + pz.doubleValue();
-                    BlockPos bp = BlockPos.ofFloor(x, y, z);
+                    BlockPos bp = BlockPos.ofFloored(x, y, z);
                     tasks.add(new Extras.Task(kind, bp.asLong(), x, y, z, eid, yaw, List.of()));
                 }
             }

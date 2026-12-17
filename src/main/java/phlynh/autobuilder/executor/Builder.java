@@ -1157,7 +1157,7 @@ public final class Builder {
         double reach = p.getBlockInteractionRange() - cfg.reachMargin;
         BlockPos cell = Mover.findStand(w, focus, reach, cfg.standSearchRadius, this::pendingCell, Geo.pos(p), true);
         if (cell == null) {
-            msg("no scaffold cell near " + BlockPos.ofFloor(focus).toShortString());
+            msg("no scaffold cell near " + BlockPos.ofFloored(focus).toShortString());
             return;
         }
         BlockPos floor = cell.down();

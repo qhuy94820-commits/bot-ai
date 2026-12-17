@@ -71,7 +71,7 @@ public final class Mover {
      */
     public static BlockPos findStand(ClientWorld w, Vec3d focus, double reach, int radius, LongPredicate blocked,
                                      Vec3d from, boolean relaxFloor) {
-        BlockPos c = BlockPos.ofFloor(focus);
+        BlockPos c = BlockPos.ofFloored(focus);
         BlockPos best = null;
         double bestScore = Double.MAX_VALUE;
         BlockPos.Mutable m = new BlockPos.Mutable();
