@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "phlynh_autobuilder",
+  "version": "0.1.0",
+  "name": "Phlynh Autonomous Auto Builder",
+  "description": "Client-side autonomous schematic builder (planner, placement solver, supervisor, checkpoints).",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "phlynh.autobuilder.AutoBuilderMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "baritone": "*"
+  }
+}
